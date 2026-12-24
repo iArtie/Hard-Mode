@@ -170,18 +170,24 @@ using namespace geode::prelude;
 
         usersLayer->addChild(commentList);
    
-        m_mainLayer->setScale(0.2f);
+        /*m_mainLayer->setScale(0.2f);
 
         auto scaleUp = cocos2d::CCEaseExponentialOut::create(
             cocos2d::CCScaleTo::create(0.3f, 1.0f)
         );
 
-        m_mainLayer->runAction(scaleUp);
+        m_mainLayer->runAction(scaleUp);*/
     
 
         return true;
     }
 
+    void CreditsLayer::show() {
+        Popup::show();
+        m_mainLayer->stopAllActions();
+        m_mainLayer->setScale(0.2f);
+        m_mainLayer->runAction(CCEaseExponentialOut::create(CCScaleTo::create(0.3f, 1.0f)));
+    }
 
     void CreditsLayer::createProfilePlaceholder(CCLayer* layer,const char* username, int color1, int color2, int colorGlow,int iconID, int accountID, CCPoint position)
     {

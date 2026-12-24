@@ -6,12 +6,12 @@ class $modify(LoadingLayer)
 {
     bool init(bool a1) {
 
-        std::filesystem::path zipFilePath = Mod::get()->getResourcesDir() / "hardmodeTextures.zip";
-        std::filesystem::path unzipDir = Mod::get()->getResourcesDir() / "hardmodeTextures";
+        asp::fs::Path zipFilePath = Mod::get()->getResourcesDir() / "hardmodeTextures.zip";
+        asp::fs::Path unzipDir = Mod::get()->getResourcesDir() / "hardmodeTextures";
 
         auto result = geode::utils::file::Unzip::intoDir(zipFilePath, unzipDir);
 
-        auto unzipDirStr = geode::utils::string::pathToString(unzipDir);
+        auto unzipDirStr = unzipDir.string();
 
         CCFileUtils::get()->addTexturePack(CCTexturePack{
             .m_id = this->getID(),

@@ -47,7 +47,7 @@ class $modify(LevelPage)
             auto oldSprite = this->m_levelDisplay->getChildByTag(1337);
             if (oldSprite) oldSprite->removeFromParent();
 
-            int demonValue = 0;
+            int demonValue = 6;
 
             switch (level->m_difficulty)
             {
@@ -65,7 +65,7 @@ class $modify(LevelPage)
                 break;
             }
 
-            auto fileName = CCString::createWithFormat("diffIcon_0%d_btn_001.png", demonValue)->getCString();
+            auto fileName = CCString::createWithFormat("diffIcon_%02d_btn_001.png", demonValue)->getCString();
             auto newDemonSprite = CCSprite::createWithSpriteFrameName(fileName);
             newDemonSprite->setPosition(this->m_difficultySprite->getPosition());
             newDemonSprite->setScale(this->m_difficultySprite->getScale());

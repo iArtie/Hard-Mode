@@ -5,6 +5,7 @@
 using namespace geode::prelude;
 
 class $modify(MenuLayer) {
+
     bool init() {
         if (!MenuLayer::init()) return false;
 
@@ -27,6 +28,15 @@ class $modify(MenuLayer) {
 
         editorButton->setSprite(grayButton);
 
+        auto newsBtn = typeinfo_cast<CCMenuItemSpriteExtra*>(this->getChildByIDRecursive("news-button"));
+        if (newsBtn) {
+            auto spr = typeinfo_cast<CCSprite*>(newsBtn->getNormalImage());
+            auto frame = CCSpriteFrameCache::get()->spriteFrameByName("GJ_moreGamesBtn_001.png");
+            if (spr && frame) {
+                spr->setDisplayFrame(frame);
+                spr->removeAllChildren();
+            }
+        }
 
         return true;
     }
@@ -66,7 +76,9 @@ class $modify(MenuLayer) {
 
     }
 
-    void onMoreGames(CCObject * sender)
+    void updateNewsBadge() {}
+
+    void onNews(CCObject * sender)
     {
 
         auto creditsLayer = CreditsLayer::create();

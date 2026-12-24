@@ -4,7 +4,7 @@ using namespace geode::prelude;
 
 class $modify(LevelTools)
 {
-    static bool verifyLevelIntegrity(gd::string verifyString, int levelID)
+    static bool verifyLevelIntegrity(std::string verifyString, int levelID)
     {
         return true;
     }
@@ -132,6 +132,96 @@ class $modify(LevelTools)
             level->m_stars = 13;
             level->m_demon = 1;
             level->m_difficulty = GJDifficulty::DemonEasy;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 14:
+            level->m_levelName = "Clubstep";
+            level->m_audioTrack = 13;
+            level->m_stars = 20;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::Demon;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 15:
+            level->m_levelName = "Electrodynamix";
+            level->m_audioTrack = 14;
+            level->m_stars = 15;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonMedium;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 16:
+            level->m_levelName = "Hexagon Force";
+            level->m_audioTrack = 15;
+            level->m_stars = 14;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonEasy;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 17:
+            level->m_levelName = "Blast Processing";
+            level->m_audioTrack = 16;
+            level->m_stars = 12;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonEasy;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 18:
+            level->m_levelName = "Theory of Everything 2";
+            level->m_audioTrack = 17;
+            level->m_stars = 25;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonInsane;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 19:
+            level->m_levelName = "Geometrical Dominator";
+            level->m_audioTrack = 18;
+            level->m_stars = 12;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonEasy;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 20:
+            level->m_levelName = "Deadlocked";
+            level->m_audioTrack = 19;
+            level->m_stars = 30;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonExtreme;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 21:
+            level->m_levelName = "Fingerdash";
+            level->m_audioTrack = 20;
+            level->m_stars = 14;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonEasy;
+            level->m_requiredCoins = 0;
+            level->m_timestamp = 0;
+            level->m_coins = 3;
+            break;
+        case 22:
+            level->m_levelName = "Dash";
+            level->m_audioTrack = 21;
+            level->m_stars = 15;
+            level->m_demon = 1;
+            level->m_difficulty = GJDifficulty::DemonMedium;
             level->m_requiredCoins = 0;
             level->m_timestamp = 0;
             level->m_coins = 3;
